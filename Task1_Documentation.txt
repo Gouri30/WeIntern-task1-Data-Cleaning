@@ -1,0 +1,85 @@
+
+WEINTERN DATA SCIENCE INTERNSHIP
+TASK 1: E-COMMERCE DATASET CLEANING
+
+1. OBJECTIVE
+Clean an e-commerce dataset by handling missing values,
+detecting duplicates, performing validation checks,
+and documenting all cleaning decisions.
+
+2. RAW DATA INSPECTION
+Original records: 103
+Columns: 11
+Dataset: E-commerce orders
+Raw file: commerce_raw.csv
+
+3. MISSING VALUE ANALYSIS
+Missing values were inspected column by column.
+Missing data percentages were calculated.
+
+Numeric columns:
+Missing Quantity, Unit Price, and Total Amount values
+were filled using median imputation.
+
+Categorical columns:
+Missing values were filled with 'Unknown'.
+
+Order Date:
+Two invalid or missing dates were retained as NaT.
+These records were not deleted because other business
+information was still useful.
+
+4. DUPLICATE ANALYSIS
+Fully duplicated rows detected: 3
+Repeated Order IDs investigated: 3
+Confirmed accidental duplicate records removed: 3
+
+Original records: 103
+Final records: 100
+
+5. DATA VALIDATION
+Negative Quantity: None found
+Zero or Negative Unit Price: None found
+Negative Total Amount: None found
+Invalid Order Dates: 2
+Category spelling inconsistencies: Standardized
+Delivery Status inconsistencies: Standardized
+
+6. AMOUNT CONSISTENCY
+Initial amount mismatches: 12
+Rounding differences excluded: 8
+Genuine mismatches: 4
+Confirmed mismatches corrected using:
+Quantity * Unit Price
+
+Final amount mismatches: 0
+
+7. CLEANING DECISIONS
+Numeric missing values were handled using median.
+Categorical missing values were replaced with Unknown.
+Confirmed fully duplicated rows were removed.
+Repeated order IDs were investigated before deletion.
+Category and Delivery Status text was standardized.
+Invalid dates were retained and documented.
+Amount mismatches were corrected using the stated
+dataset calculation assumption.
+
+8. FINAL DATASET
+File: commerce_cleaned.csv
+Rows: 100
+Columns: 11
+Duplicate Rows: 0
+Missing Order Dates: 2
+Other Missing Values: 0
+
+9. FILE MANAGEMENT
+Raw dataset retained unchanged:
+commerce_raw.csv
+
+Cleaned dataset saved separately:
+commerce_cleaned.csv
+
+10. CONCLUSION
+The dataset was cleaned and validated successfully.
+Cleaning decisions and assumptions were documented.
+The final dataset is ready for further sales analysis.
